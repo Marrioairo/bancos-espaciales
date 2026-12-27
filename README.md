@@ -6,7 +6,8 @@ Archivo de estudio sobre tres formas de obtener energía de residuos: gasura, co
 
 ## Estado
 
-- **Fase 0:** cumplida, salvo ver los videos, algunos precios y trámites locales.
+- **Uso:** referencia para guardar, por si algún día hay escasez.
+- **Fase 0:** cumplida, salvo ver los videos y algunos precios.
 - **Fases 1 a 4:** documentadas, sin iniciar.
 - **Recomendación:** biodigestor primero, gasura para estudio, pirólisis casera descartada.
 

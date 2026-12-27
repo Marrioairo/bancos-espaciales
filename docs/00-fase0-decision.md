@@ -1,8 +1,8 @@
 # Fase 0: estudio y decisión de ruta
 
-Versión 3, 27 de diciembre de 2026. Corrige las anteriores con el manual, la FAO y las leyes ya leídos (ver `auditoria-plan.md`).
+Versión 4, 27 de diciembre de 2026. Corrige las anteriores con el manual, la FAO y las leyes ya leídos (ver `auditoria-plan.md`).
 
-**Alcance:** solo archivar y documentar. No se construye nada.
+**Alcance:** referencia para una posible escasez. No se construye nada.
 
 ## Cómo leer la evidencia
 
@@ -29,7 +29,7 @@ La gasura queda como segunda ruta, de estudio. La pirólisis casera queda descar
 
 **Lo que haría cambiar esta decisión:** no tener residuo húmedo constante, o necesitar electricidad en vez de calor. En esos casos la ruta a estudiar es la gasura con motor estacionario.
 
-**Lo que el biodigestor no es:** una solución de emergencia. Hay que empezar a probar el gas unos 15 días después de la carga, y puede tardar 30 a 45 [B].
+**Lo que el biodigestor no es:** una solución de emergencia. Hay que empezar a probar el gas unos 15 días después de la carga, y puede tardar 30 a 45 [L].
 
 ## Las tres rutas
 
@@ -77,7 +77,7 @@ Comparación útil: Petgas, en Veracruz, reporta unos 1,350 L por 1.5 t de plás
 
 ## Ruta 3: otras energías
 
-- **Biodigestor.** Una guía da 35 L de biogás por kg de estiércol de vaca con 50 días de retención [B]. No encontré un dato confiable para residuos de cocina. El primer gas se ventila sin usarse, porque puede traer oxígeno [B]. El H₂S es tóxico y corrosivo, y se retiene con un filtro de hierro [B].
+- **Biodigestor.** La FAO da, por kg húmedo, 40 L de biogás con estiércol de vaca, 60 con cerdo y 80 con gallina [L]. Una familia de cinco gasta 1.5 m³ al día para cocinar 5 horas: unos 37.5 kg de estiércol de vaca [L] [C]. El manual también suma el gas de residuos vegetales, pero no deja claro si es en peso seco. No encontré un dato confiable para sobras de cocina. El primer gas se suelta sin usarse, durante 10 a 15 días [L]. El H₂S se retiene con compuestos de hierro [L].
 - **Compost con recuperación de calor y biochar.** Sin investigar a fondo. No verifiqué que exista mercado local para vender biochar.
 - **Generador con gasificador.** Mismos riesgos de CO que la ruta 1.
 - **Biodiésel de aceite usado.** Usa metanol (tóxico, inflamable) y sosa o potasa (corrosivas) [G]. No es un proceso de cocina.
@@ -119,7 +119,7 @@ Precios de lista en línea consultados el 27 de diciembre de 2026; los anuncios 
 
 El empate está en 15 MXN por kg de carbón, o 19 con el consumo más bajo del manual. **Con carbón de tienda, la gasura cuesta más del doble que la gasolina.** Con residuo gratis no hay que comprar carbón, pero hacen falta unos 20 kg de residuo crudo por cada 100 km, más el equipo y el trabajo.
 
-**Biogás contra gas LP.** Con 60 % de metano, 1 m³ tiene unos 21.5 MJ; el gas LP, unos 46 MJ/kg. Entonces 1 m³ de biogás equivale a 0.47 kg de gas LP, unos **10 MXN**. Reemplazar un cilindro pide cerca de 43 m³, o sea unos **1,200 kg de estiércol** a 35 L/kg. El ahorro es modesto.
+**Biogás contra gas LP.** Con 60 % de metano, 1 m³ tiene unos 21.5 MJ; el gas LP, unos 46 MJ/kg. Entonces 1 m³ de biogás equivale a 0.47 kg de gas LP, unos **10 MXN**. Reemplazar un cilindro pide cerca de 43 m³, o sea unos **1,070 kg de estiércol** a 40 L/kg. El ahorro es modesto.
 
 **Electricidad.** No calculé costo por kWh: faltan el consumo del motor y su precio. Con luz de 1.15 a 1.39 MXN/kWh, el valor probable es el respaldo, no el ahorro.
 

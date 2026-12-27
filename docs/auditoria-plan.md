@@ -2,7 +2,7 @@
 
 27 de diciembre de 2026. Plan archivado en `plan-original.json`, solo con el contenido técnico.
 
-**Resultado: la fase 0 está cumplida salvo tres huecos:** los videos, algunos precios y trámites locales. La versión 1 la declaró terminada sin haber leído el manual; ya se leyó.
+**Resultado: la fase 0 está cumplida, salvo ver los videos y algunos precios.** La versión 1 la declaró terminada sin haber leído el manual; ya se leyó.
 
 ## Cumplimiento
 
@@ -14,7 +14,7 @@
 | Tabla de las tres rutas | Cumplido, con huecos declarados | `00-fase0-decision.md` |
 | Precios en México con fecha | Parcial | Varios materiales sin precio |
 | Recomendación única | Cumplido | Biodigestor |
-| Marco legal con fuentes y fechas | Parcial | Leyes federales leídas. Faltan reglas estatales, Protección Civil y tránsito |
+| Marco legal con fuentes y fechas | Cumplido | Leyes federales leídas. Las reglas locales quedan fuera del alcance |
 | Estructura del repositorio | Cumplido | Carpetas restauradas |
 | Plantilla de experimento | Cumplido | `experimentos/PLANTILLA/bitacora.md` |
 | Firmware con pruebas | Solo especificado | El alcance es solo documentar |

@@ -1,8 +1,18 @@
 # Energía a partir de basura: guía de consulta
 
-Versión 3, 27 de diciembre de 2026. **Borra las anteriores:** la primera traía una instrucción peligrosa sobre hacer carbón en un recipiente sellado.
+Versión 4, 27 de diciembre de 2026. Borra las anteriores.
 
-Esta guía sirve para entender y decidir. No es un manual de construcción.
+Para guardar y usar solo si algún día falta gas, luz o gasolina.
+
+## Qué hacer según cuánto dure la escasez
+
+| Duración | Para cocinar | Para luz | Para mover un motor |
+|---|---|---|---|
+| Días | Leña seca, **siempre afuera**. Comida que no se cocina | Lámparas, batería externa, panel solar | Guardar la gasolina para lo urgente |
+| Semanas | Leña afuera, y empezar un biodigestor | Panel solar | Lo mismo |
+| Meses | Biogás | Panel solar, lámpara de biogás | Gasura, con alguien que sepa de motores |
+
+El biogás tarda de 15 a 45 días en servir. Por eso se empieza en cuanto se ve que la escasez va para largo.
 
 ## Si alguien se siente mal cerca de humo, brasas o gas
 
@@ -39,50 +49,93 @@ La gasura trae cerca de 30 %, unas **300,000 ppm**.
 - Conectar un generador a un contacto de la casa: puede electrocutar a quien repara la línea.
 - Confiar en un sensor MQ-7 como alarma.
 
-## Qué sirve en cada caso
+## Biogás: gas para cocinar con estiércol
 
-| Situación | Qué ayuda ese día | Qué no |
+La basura húmeda se pudre sin aire dentro de un tanque cerrado y suelta un gas que se quema. Lo que sale del tanque sirve de abono. Las cantidades y la puesta en marcha salen del *Manual de biogás* de la FAO; parte de los cuidados y de la tabla de fallas es conocimiento técnico general.
+
+### Cuánto hace falta
+
+Un quemador gasta unos 0.3 m³ de gas por hora. Con estiércol de vaca:
+
+| Cocina al día | Estiércol al día | Agua al día | Mezcla dentro del tanque |
+|---|---|---|---|
+| 1 hora | 7.5 kg | 7.5 L | 525 L |
+| 2 horas | 15 kg | 15 L | 1,050 L |
+| 5 horas, familia de 5 | 37.5 kg | 37.5 L | 2,625 L |
+
+Falta sumar el espacio para el gas. Está calculado para 35 días dentro del tanque; con frío tarda más.
+
+Una vaca de 500 kg da unos 10 kg aprovechables al día: **una sola vaca alcanza para poco más de una hora de cocina.**
+
+| Estiércol | Gas por kg | Agua por kg |
 |---|---|---|
-| Sin gas para cocinar | Comida que no se cocina. Estufa de leña **afuera**, con ramas secas | Empezar un biodigestor |
-| Apagón | Lámparas, batería externa, panel solar | Improvisar un gasógeno |
-| Falta gasolina | Reducir traslados y compartir viajes | Hacer gasolina de plástico |
+| Vaca | 40 L | 1 L |
+| Cerdo | 60 L | 3 L |
+| Gallina | 80 L | 3 L |
 
-**Ninguna de las tres rutas resuelve una emergencia de un día para otro.** Todas necesitan equipo hecho y probado de antes.
+**Solo con sobras de cocina** no hay un dato confiable. Además se acidifican con facilidad: conviene usarlas como complemento del estiércol.
 
-## Las rutas en breve
+### Cómo se pone en marcha
 
-**Biodigestor: la primera opción si algún día se construye.** Residuo húmedo que fermenta sin aire y da gas para cocinar. Tarda de 15 a 45 días en arrancar. El gas es explosivo y trae H₂S, que es tóxico: va afuera, ventilado y lejos de flamas.
+1. Llenar el tanque de agua para buscar fugas. Vaciar hasta dejar un tercio.
+2. Cargar la mezcla: partes iguales de estiércol y restos vegetales picados, diluidos en agua hasta cerca de 10 % de sólidos.
+3. Romper la costra que flota y cerrar.
+4. Dejar la salida de gas abierta de 5 a 7 días. Después cerrar, dejar subir la presión y soltar el gas; repetir hasta completar 10 a 15 días. **Ese primer gas no se usa:** trae aire.
+5. A los 15 días, probar una llama pequeña **en el quemador, lejos del tanque**. Llama azul y pareja: ya sirve.
+6. Si no prende, soltar el gas y repetir otro día.
+7. Desde entonces, cargar un poco cada día. Sale la misma cantidad de abono líquido.
 
-**Gasura: para estudiar.** Residuo carbonizado que da un gas con cerca de 30 % de CO. Puede mover un motor con alrededor de 30 % menos potencia. La energía sale del carbón, no del agua.
+### Si falla
 
-**Gasolina de plástico: descartada.** Da un líquido crudo inflamable, no gasolina de bomba. Plantas piloto han explotado.
+| Problema | Causa probable | Qué hacer |
+|---|---|---|
+| No prende a los 30 o 45 días | Acidez, frío o químicos en la carga | Revisar que el pH no baje de 6 y suspender la carga |
+| Sale poco gas | Fuga, frío o poca carga | Buscar fugas con agua y jabón, nunca con fuego |
+| La llama se apaga | Agua en la manguera | Vaciarla en el punto más bajo |
 
-## Qué conviene tener
+### Cuidados
 
-| Cosa | Precio de referencia (MXN) |
+- Con 6 a 12 % de gas en el aire **explota**. Tanque y manguera van afuera, sin flamas ni cigarros cerca.
+- Huele a huevo podrido por el H₂S, que es tóxico. **Si el olor desaparece de golpe, no te confíes:** en cantidad alta adormece el olfato.
+- Poner un apagallamas antes del quemador y una salida de alivio que no se pueda tapar.
+- **Nunca meterse al tanque**, ni vacío: no hay aire respirable.
+- El abono puede traer parásitos. No usarlo en verduras que se comen crudas, y lavarse las manos.
+
+## Gasura: gas para motor con carbón
+
+Aire y un poco de agua pasan por carbón encendido dentro de un tambor. Sale un gas con cerca de 30 % de monóxido de carbono, que se filtra y mueve un motor de gasolina con alrededor de 30 % menos potencia.
+
+| Qué pide | Dato |
 |---|---|
-| Alarma de CO de marca, para la casa | 509 a 639 |
-| Extintor PQS de 4.5 kg | 760 a 842 |
-| Lámparas y batería externa cargadas | Sin verificar |
-| Agua y comida que no necesite cocción | Sin verificar |
-| Esta guía guardada en el celular | 0 |
+| Combustible | Residuo **vegetal**, seco y ya hecho carbón: madera, poda, cáscaras |
+| Tamaño | Trozos de 3 a 15 mm |
+| Rendimiento | De 4 kg de residuo crudo sale 1 kg de carbón |
+| Moto de 125 cc | De 4 a 5 kg de carbón por 100 km, según el autor |
+| Auto de 3.6 L | 15 kg de carbón por 100 km, según el autor |
+| No sirve | Huesos de aceituna con sal, carbón mineral, plástico |
 
-La alarma avisa, pero no vuelve seguro quemar algo adentro.
+**Es la ruta que más fácil mata.** Los peores momentos son al encender, al recargar y al apagar. Requiere el manual completo y a alguien que sepa de motores; esta guía no basta para armarla.
 
-## Números para no engañarse
+## Gasolina de plástico: no
 
-- Con carbón de tienda, una moto a gasura costaría unos **173 MXN por 100 km**, contra 76 con gasolina.
-- 1 m³ de biogás reemplaza unos **10 MXN** de gas LP.
-- Un cilindro de 20 kg equivale a unos 43 m³ de biogás, cerca de 1,200 kg de estiércol.
+Da un líquido inflamable sucio, no gasolina. El reactor casero puede tapar sus tubos y explotar, y algunos plásticos sueltan gases tóxicos. Ni en una escasez vale el riesgo.
 
-Son cálculos de escritorio, no mediciones.
+## Qué guardar desde hoy
 
-## Legal
+- Esta guía y los dos manuales, descargados en el celular: en una escasez puede no haber internet.
+- Una alarma de monóxido de carbono y un extintor.
+- Lámparas y batería externa cargadas. Un panel solar pequeño, si se puede.
+- Agua, y comida que no necesite cocción.
+- Leña seca, bajo techo y lejos de la casa.
 
-La Ley de Hidrocarburos fue abrogada en marzo de 2025. Hoy aplican la Ley del Sector Hidrocarburos y la Ley de Biocombustibles.
+## Para no engañarse
 
-**Producir biogás o gasura para uso propio también pide autorización de SENER**, según el texto de la ley y su reglamento. Las escuelas y universidades a nivel laboratorio están exentas. No vendas combustible ni circules con un vehículo convertido.
+- 1 m³ de biogás equivale a 0.47 kg de gas LP. Un cilindro de 20 kg equivale a unos 43 m³, cerca de **una tonelada de estiércol de vaca**.
+- Comprar carbón para la moto sale al doble que la gasolina. Solo conviene si no hay gasolina.
+- En México, producir estos combustibles pide autorización federal, también para uso propio. En el repositorio está el detalle.
 
 ## Crédito
 
 La gasura es un proyecto del Ing. Edmundo Ramos, "Auto a Basura": autoabasura.com
+
+Manual de biogás: FAO, 2011. https://www.fao.org/4/as400s/as400s.pdf

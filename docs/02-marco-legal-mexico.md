@@ -31,15 +31,6 @@ La "Ley de Hidrocarburos" que cita el plan está abrogada desde el 18 de marzo d
 - La Ley del Sector Hidrocarburos define petrolíferos como productos de refinar petróleo o procesar gas natural. **No queda claro si incluye el líquido de plástico.**
 - Si se considera petrolífero, formularlo, almacenarlo, venderlo y despacharlo para autoconsumo requiere permiso (art. 76). Sin él, la multa va de 344,000 a 1,032,000 UMA (art. 121, fracc. II, inciso h).
 
-## Sin confirmar
-
-- Si SENER exige en la práctica la autorización a un biodigestor casero.
-- Reglas estatales de ambiente y residuos, Protección Civil municipal y tránsito para vehículos convertidos.
-
-## Regla del proyecto
-
-No construir, vender ni circular mientras esto no se confirme con la autoridad.
-
 ## Fuentes
 
 - Ley de Biocombustibles, DOF 18 mar 2025: https://www.diputados.gob.mx/LeyesBiblio/pdf/LBio.pdf

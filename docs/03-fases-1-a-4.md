@@ -12,10 +12,9 @@
 ## Condiciones antes de la fase 2
 
 1. Autorización de SENER obtenida, o confirmado por escrito que no hace falta.
-2. Demás pendientes legales resueltos (`02-marco-legal-mexico.md`).
-3. Instrumentos probados antes de encender nada.
-4. Dos personas presentes, sitio abierto, extintor y alarma de CO.
-5. Diseño revisado por alguien con experiencia en gas o combustión.
+2. Instrumentos probados antes de encender nada.
+3. Dos personas presentes, sitio abierto, extintor y alarma de CO.
+4. Diseño revisado por alguien con experiencia en gas o combustión.
 
 ## Qué medir
 

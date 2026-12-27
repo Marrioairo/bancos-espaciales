@@ -1,6 +1,6 @@
 # Fuentes
 
-Consulta: 27 de diciembre de 2026. **Leídos en el original:** el manual del autor, los capítulos 2.1 a 2.4, 2.7, 2.8 y 6.4 de la FAO, y los artículos legales citados. **El resto se vio solo como extracto de búsqueda.** Las legales están en `02-marco-legal-mexico.md`.
+Consulta: 27 de diciembre de 2026. **Leídos en el original:** el manual del autor, partes del *Manual de biogás* de la FAO, los capítulos 2.1 a 2.4, 2.7, 2.8 y 6.4 de la FAO, y los artículos legales citados. **El resto se vio solo como extracto de búsqueda.** Las legales están en `02-marco-legal-mexico.md`.
 
 ## Gasura
 - Manual del autor: https://autoabasura.com/archivos/Guia-en-Espanol-Auto-a-Basura-Completa.pdf
@@ -27,7 +27,7 @@ Consulta: 27 de diciembre de 2026. **Leídos en el original:** el manual del aut
 - Petgas: https://www.yahoo.com/news/mexican-startup-tackles-plastic-waste-050329687.html
 
 ## Biodigestor
-- FAO, Manual de biogás: https://www.fao.org/4/as400s/as400s.pdf
+- FAO, Manual de biogás, leído en las partes de rendimiento, seguridad, cálculo y arranque: https://www.fao.org/4/as400s/as400s.pdf
 - Martí Herrero, Biodigestores tubulares: https://www.researchgate.net/publication/337064154_Biodigestores_Tubulares_guia_de_diseno_y_manual_de_instalacion_2019_J_Marti_Herrero
 - Manual CONAHCYT, primer gas: https://repositorio-energia.conahcyt.mx/jspui/bitstream/1000/178/3/Entregable%2010_2%20Manual%20biodigestor.pdf
 
