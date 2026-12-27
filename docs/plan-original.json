@@ -1,0 +1,76 @@
+{
+  "plan": "Ruta de energía a partir de basura: gasura, gasolina de plástico y energías ecológicas con residuos",
+  "protocolo": "BASTET en cada fase: base verificada con fuentes y fechas, criterios de aceptación observables antes de construir, supuestos/riesgos/contraejemplos, TDD real en el código de medición y registro, ejecución limpia, auditoría final con evidencia. Nada se declara funcionando sin medición.",
+  "contexto_verificado": {
+    "ruta_1_gasura": {
+      "fuente": "Ing. Edmundo Ramos, Córdoba, Argentina. Canal YouTube @autoabasura, sitio autoabasura.com",
+      "video_referencia": "https://youtu.be/SUaFybs4CBw (Auto a Basura. Construccion y encendido, 1 jun 2022)",
+      "manual": "Guía completa en español, versión julio 2025, gratuita en autoabasura.com; el PDF descargado tiene 20 páginas aunque el sitio anuncia 50.",
+      "que_es": "Gasificador que produce 'gasura': monóxido de carbono de residuos orgánicos secos carbonizados + hidrógeno por termólisis de gotas de agua. Alimenta motor de gasolina sin modificarlo, generador, cocina o calefacción. No es gasolina líquida.",
+      "afirmaciones_del_autor_a_verificar": "Auto hasta 115 km/h, moto 125cc hasta 75 km/h, consumo aprox. 3.5 kg de residuo carbonizado por 100 km en moto a 60 km/h, construcción sin soldadura con remaches y silicona"
+    },
+    "ruta_2_gasolina_de_plastico": {
+      "que_es": "Pirólisis de plástico: calentar sin oxígeno, condensar vapores y obtener un líquido tipo petróleo que se puede fraccionar en gasolina/diésel",
+      "referencias": "Gerardo Nungaray 'Güero Bombas' en Zacatecas (plástico a diésel/gasolina con catalizador, premios internacionales, microrrefinerías); Julian Brown / Plastoline en EE. UU. (pirólisis asistida por microondas, viral); Fidel Ontiveros en Venezuela (reactor casero, 1 kg de plástico a ~1 L de combustible)",
+      "advertencia": "Obtener un líquido inflamable no es producir gasolina certificada para autos. PET y PVC generan dioxinas y furanos: prohibidos en el proceso"
+    },
+    "ruta_3_otras_energias_con_basura": [
+      "Biodigestor: residuos orgánicos húmedos a biogás (metano) para cocinar; tecnología madura y segura a escala casera",
+      "Compostaje con recuperación de calor y biochar (carbón vegetal) como producto vendible",
+      "Gasificación para generador eléctrico estacionario (la guía 'Electricidad gratis' del mismo autor)",
+      "Aceite vegetal usado a biodiésel, si hay fuente local de aceite de fritura"
+    ]
+  },
+  "reglas_de_seguridad_innegociables": [
+    "El gasura es monóxido de carbono: incoloro, inodoro y mortal. Solo al aire libre, detector de CO obligatorio en cualquier prueba, nunca dentro de casa, cochera cerrada o cerca de personas/dormitorios",
+    "Nada de PVC ni PET en pirólisis; nada de residuos hospitalarios, baterías, llantas con acero sin control, ni plásticos con cloro",
+    "Recipientes a presión, vapores inflamables y altas temperaturas: válvula de alivio, extintor a la mano, distancia, y primera prueba siempre en escala mínima",
+    "Legal en México: producir combustible para autoconsumo experimental no es lo mismo que venderlo o circular en vía pública; verificar normas de SEMARNAT, Protección Civil municipal y Ley de Hidrocarburos antes de cualquier uso fuera de laboratorio. Nada de venta de gasolina casera",
+    "No copiar el manual como propio: citar al autor, respetar su licencia y patente pendiente"
+  ],
+  "fases": [
+    {
+      "fase": 0,
+      "nombre": "Estudio y decisión de ruta",
+      "trabajo": "Leer completo el manual de Auto a Basura, ver los videos del canal, y comparar las tres rutas en una tabla: costo de arranque, dificultad, riesgo, producto obtenido, uso realista local (¿hay residuos secos? ¿plástico? ¿aceite usado? ¿necesidad: transporte, electricidad, cocina?)",
+      "entrega": "Documento de decisión con recomendación única y porqué; lista de materiales con precios verificados en México con fecha",
+      "criterio_de_aceptacion": "Se elige ruta con datos, no por el video más viral"
+    },
+    {
+      "fase": 1,
+      "nombre": "Instrumentación y registro antes que fuego",
+      "trabajo": "Repo con bitácora de experimentos, sensores ESP32 (temperatura, CO, presión), y tablero de registro. Primero se mide, luego se quema",
+      "entrega": "Código con tests reales de conversión y registro; plantilla de experimento: hipótesis, variables, resultado, foto",
+      "criterio_de_aceptacion": "Un experimento sin registro completo no cuenta como resultado"
+    },
+    {
+      "fase": 2,
+      "nombre": "Prototipo mínimo de la ruta elegida",
+      "trabajo": "Si es gasura: gasificador chico según manual, primera prueba con carbón vegetal comprado (consejo del autor), alimentando un motor estacionario o generador pequeño, nunca directo a un vehículo en calle. Si es pirólisis: reactor mínimo sellado con condensador y medición de rendimiento por kilo. Si es biodigestor: tanque casero con medición de gas por día",
+      "entrega": "Prototipo fotografiado, lista de materiales real con costo, primera medición con números",
+      "criterio_de_aceptacion": "Funciona una vez, medido, al aire libre, con detector de CO y extintor presentes"
+    },
+    {
+      "fase": 3,
+      "nombre": "Medición seria y costo por unidad",
+      "trabajo": "Repetir el experimento variando residuo y cantidad; calcular costo real por litro de combustible, por kWh o por hora de cocción, incluyendo el trabajo de carbonizar/recolectar y la energía de arranque",
+      "entrega": "Tabla de resultados con promedios y dispersión; comparación honesta contra gasolina, gas LP y electricidad de CFE",
+      "criterio_de_aceptacion": "Si sale más caro que lo comercial, se dice así y se decide si el valor es aprendizaje o autonomía"
+    },
+    {
+      "fase": 4,
+      "nombre": "Aplicación útil y siguiente nivel",
+      "trabajo": "Según resultados: generador para respaldo, cocina a biogás, o biochar",
+      "entrega": "Propuesta de aplicación con números y riesgos; nada se vende sin verificar legalidad y seguridad",
+      "criterio_de_aceptacion": "Un uso real sostenido dos semanas, o cierre documentado del experimento"
+    }
+  ],
+  "estructura_del_repo": [
+    "README.md en español: qué es, rutas, seguridad primero",
+    "docs/ manual citado, comparación de rutas, marco legal México con fuentes y fechas",
+    "experimentos/ una carpeta por experimento con bitácora, fotos y datos crudos",
+    "firmware/ sensores ESP32 en ESP-IDF puro (sin Arduino), con tests",
+    "datos/ CSV de mediciones y análisis reproducible"
+  ],
+  "primera_entrega_esperada": "Fase 0 completa: lectura del manual resumida con afirmaciones separadas de hechos, tabla comparativa de las tres rutas con costos en México verificados, y recomendación de por dónde empezar"
+}
