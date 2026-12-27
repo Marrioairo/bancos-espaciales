@@ -11,6 +11,23 @@
 3. **Lo que no esté descargado y probado antes, no existirá ese día.**
 4. La energía manda: primero luz y teléfono, después lo demás.
 
+## Primero lo primero: la regla de los 3
+
+La tecnología es lo último. Una persona aguanta, como regla general [G]:
+
+- 3 minutos sin aire
+- 3 horas sin refugio en frío o calor extremo
+- 3 días sin agua
+- 3 semanas sin comida
+
+**Orden de prioridad:** seguridad, agua, refugio y temperatura, energía, comida, salud, y hasta el final, comunicación.
+
+- **Agua:** unos 4 L por persona al día, para beber e higiene, mínimo 3 días [B]. Si se acaba la de reserva, hervir un minuto a borbotón es lo más confiable; también sirven las gotas de cloro sin aroma o un filtro. Consulta ready.gov/water para las dosis exactas.
+- **Botiquín y medicinas personales** para varios días, y una copia en papel de recetas y padecimientos.
+- **Documentos y dinero:** copias en papel y efectivo en billetes chicos; sin luz no hay terminal de tarjeta.
+
+Esta guía trata la parte de energía y comunicación. Lo de arriba va primero.
+
 ## Primera hora sin luz
 
 1. Desconecta los aparatos delicados: al volver la luz puede haber picos.
@@ -55,11 +72,42 @@
 - **Se alimenta directo de batería**, sin inversor. Con USB-C, el cargador debe dar 100 W a 20 V [B]. Prueba el cable antes.
 - Enciéndelo por ratos: mandar mensajes, descargar noticias, apagar.
 
-### Lo que sí se recibe gratis
+### La verdad sobre el "internet satelital gratis con una antena"
 
-- **GPS:** funciona sin internet ni señal. Solo hacen falta los mapas descargados.
-- **Fotos del clima:** los satélites Meteor-M transmiten en 137.9 MHz. Se reciben con un receptor RTL-SDR, antena y el programa SatDump [B]. **Las guías viejas ya no sirven:** los NOAA 15, 18 y 19 se apagaron en 2025 [B].
-- **Othernet** (datos por satélite, solo recepción): no pude confirmar que siga activo. No lo compres sin verificarlo.
+Circula la idea de que con un plato y un programa se "entra" al internet satelital, incluso al del gobierno o la milicia. **No funciona, y conviene entender por qué, no por regla sino por física:**
+
+- Internet es de **dos vías**: hay que **transmitir** al satélite, no solo recibir. Un plato de TV solo tiene receptor (LNB); para subir haría falta un transmisor (BUC) y un plato grande, de 1.2 a 3.7 m [B].
+- Aunque transmitieras, el satélite **solo repite a terminales que el operador autenticó**. Cada terminal lleva credenciales; sin ellas, el satélite ignora la señal. El tráfico va **cifrado**.
+- El gobierno y la milicia **no tienen "internet del aire"**: usan terminales provisionadas (VSAT, Starlink de cuenta, enlaces militares) con esas mismas credenciales. No se puede "colgar" de ellas con un plato, y entrar a esos sistemas sería acceso no autorizado a comunicaciones.
+- Todo anuncio de "internet satelital gratis de por vida" o un aparatito de unos cientos de pesos **es estafa** [B].
+
+Para tener internet por satélite en una crisis, la única vía real es un servicio contratado de antes, como Starlink, con su cuenta y su energía.
+
+### Lo que una antena SÍ recibe gratis (solo escuchar)
+
+Recibir señales abiertas es legal; descifrar lo cerrado, no [B]. Con un receptor **RTL-SDR** (unos cientos de pesos), una antena y software libre se recibe, sin pagar nada:
+
+- **GPS:** ubicación sin internet ni señal. Solo hacen falta los mapas descargados antes.
+- **Fotos del clima:** los satélites **Meteor-M** transmiten en 137.9 MHz; se decodifican con el programa SatDump [B]. **Las guías viejas ya no sirven:** los NOAA 15, 18 y 19 se apagaron en 2025 [B].
+- **Avisos marítimos y de seguridad (Inmarsat STD-C / EGC SafetyNET):** en banda L (~1.5 GHz), con una antena de parche; traen alertas y meteorología [B].
+- **Rastreo de aviones (ADS-B, 1090 MHz) y de barcos (AIS):** útil para saber qué se mueve cerca [G].
+- **Radio AM/FM y onda corta:** noticias nacionales e internacionales con un radio de pilas; lo que menos falla.
+- **TV y radio "free-to-air" (FTA):** canales abiertos por satélite, sobre todo noticias internacionales, con un plato Ku y un receptor DVB-S2. No esperes entretenimiento comercial, y la oferta se reduce cada año [B].
+
+Todo esto es **solo recepción**: te informa, pero no te conecta ni te permite responder.
+
+### Baliza de rescate (PLB): el único SOS satelital gratis de verdad
+
+Una **baliza personal de localización (PLB)** manda en 406 MHz una señal de auxilio con tu identificador al sistema internacional **Cospas-Sarsat**, que ubica la señal y avisa al centro de rescate. **No tiene mensualidad** [B].
+
+- Se activa a mano, solo para emergencia real. No sirve para platicar: solo dice "auxilio, aquí estoy".
+- Hay que **registrarla antes** (gratis) para que el rescate sepa quién eres [B].
+- Funciona donde no hay ninguna señal. Es el respaldo de último recurso, junto con el SOS por satélite del iPhone.
+- Los datos de arriba son de fuentes de otros países; confirma el registro y la autoridad en México antes de confiar en ella [B].
+
+### Othernet
+
+Datos por satélite, solo recepción. No pude confirmar que siga activo en 2026. No lo compres sin verificarlo.
 
 ## Red de malla LoRa: textos sin internet
 

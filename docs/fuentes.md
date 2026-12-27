@@ -69,3 +69,8 @@ Todas vistas solo como extracto de búsqueda.
 - Raspberry Pi, consumo: https://raspberry.tips/en/faq/raspberry-pi-power-consumption-update-2026-all-models-compared
 - Alimentos en un apagón: https://cdc.gov/food-safety/es/foods/mantenga-los-alimentos-seguros-despues-de-un-desastre-o-una-emergencia.html
 - Paneles, controladores y baterías: https://listado.mercadolibre.com.mx/panel-solar-12v-100w , https://gruporeysa.com.mx/categoria-producto/soluciones-syscom/energia-y-climatizacion/energia-solar-energia-y-climatizacion/ y https://listado.mercadolibre.com.mx/bateria-lifepo4-12v-100-ah
+- Estafa del "internet satelital gratis": https://caithness-business.co.uk/article/31742 y https://www.techspot.com/news/108874-viral-lifetime-starlink-offer-facebook-total-scam.html
+- Qué recibir con RTL-SDR (banda L, Inmarsat, Iridium): https://www.rtl-sdr.com/tag/l-band/
+- Free-to-air, legal solo sin descifrar: https://en.wikipedia.org/wiki/FTA_receiver
+- Baliza PLB / Cospas-Sarsat, sin mensualidad: https://www.sarsat.noaa.gov/emergency-406-beacons/ y https://www.acrartex.com/news/how-beacon-rescues-work/
+- Prioridades y kit de 72 horas: https://www.ready.gov/kit y https://www.ready.gov/water
