@@ -45,3 +45,27 @@ Consulta: 27 de diciembre de 2026. **Leídos en el original:** el manual del aut
 - MAX6675: https://uelectronics.com/producto/termopar-k-con-modulo-max6675/
 - ESP32: https://listado.mercadolibre.com.mx/esp
 - Carbón: https://listado.mercadolibre.com.mx/costal-de-carbon-de-mezquite
+
+## Sin luz ni internet
+Todas vistas solo como extracto de búsqueda.
+
+- Starlink Mini, ficha técnica: https://www.starlink.com/public-files/specification_sheet_mini_es-419.pdf
+- Starlink, precios en México: https://selectra.mx/companias/starlink
+- Starlink directo al celular, en pruebas: https://www.infobae.com/mexico/2026/12/11/mexico-autorizo-a-starlink-a-probar-la-conexion-directa-de-celulares-con-satelites-en-15-estados/
+- SOS por satélite en México: https://www.apple.com/mx/newsroom/2025/11/emergency-sos-via-satellite-available-today-in-mexico/
+- Garmin inReach: https://mountravel.mx/products/garmin-inreach-messenger y https://hikingguy.com/garmin-inreach-subscription-cost/
+- Meshtastic, radio: https://meshtastic.org/docs/configuration/radio/lora/
+- Meshtastic, límites del cifrado: https://meshtastic.org/docs/about/overview/encryption/limitations/
+- MeshCore y Meshtastic: https://nodakmesh.org/protocols
+- Bandas de uso libre: https://www.ift.org.mx/sites/default/files/contenidogeneral/espectro-radioelectrico/inventariodebandasdefrecuenciasclasificadascomoespectrolibre-mayo2025.pdf
+- FRS en México: https://ondaterrestre.com/frecuenciaslibres/mexico/ y https://es.wikipedia.org/wiki/Radios_de_Operaci%C3%B3n_Itinerante
+- Radioafición, red de emergencia: https://qsl.net/xe2pna/docs/rne_estatutos_y_reglamentos.pdf y https://amateurradio.mx/2024/09/13/emcom/
+- Satélites del clima: https://www.sdrstore.eu/rtl-sdr-weather-satellite-reception-2026-what-still-works/
+- Briar y Bitchat: https://www.findtribe.ai/offline-messaging-apps
+- Kiwix, archivos: https://dumps.wikimedia.org/kiwix/zim/wikipedia/
+- Kiwix, punto WiFi: https://get.kiwix.org/en/solutions/hotspots/
+- OpenWrt, malla: https://openwrt.org/docs/guide-user/network/wifi/mesh/batman
+- Mapas sin conexión: https://organicmaps.app/
+- Raspberry Pi, consumo: https://raspberry.tips/en/faq/raspberry-pi-power-consumption-update-2026-all-models-compared
+- Alimentos en un apagón: https://cdc.gov/food-safety/es/foods/mantenga-los-alimentos-seguros-despues-de-un-desastre-o-una-emergencia.html
+- Paneles, controladores y baterías: https://listado.mercadolibre.com.mx/panel-solar-12v-100w , https://gruporeysa.com.mx/categoria-producto/soluciones-syscom/energia-y-climatizacion/energia-solar-energia-y-climatizacion/ y https://listado.mercadolibre.com.mx/bateria-lifepo4-12v-100-ah
