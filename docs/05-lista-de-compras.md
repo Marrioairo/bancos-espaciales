@@ -18,8 +18,13 @@
 | Radio AM, FM y onda corta, de manivela o pilas | 300 a 900 [E] |
 | Pilas de repuesto | 150 a 400 [E] |
 | Silbato | 20 a 100 [E] |
+| Jabón, bolsas resistentes, guantes y cubeta | 100 a 300 [E] |
 
-**Subtotal: 2,800 a 5,100.**
+**Subtotal: 2,900 a 5,400.**
+
+## Comida por persona, 2 semanas
+
+Arroz 3 kg, frijol 2 kg, avena o harina 2 kg, aceite medio litro, azúcar 1 kg, sal, latas y abrelatas: **600 a 1,200 MXN** [E]. Agua: unos 56 litros.
 
 ## Nivel 2: contacto cercano
 
@@ -53,8 +58,8 @@
 
 | Hasta | Total sin opcionales |
 |---|---|
-| Nivel 1 | 2,800 a 5,100 |
-| Nivel 2 | 3,350 a 6,800 |
-| Nivel 3 | 10,650 a 19,800 |
+| Nivel 1 | 2,900 a 5,400 |
+| Nivel 2 | 3,450 a 7,100 |
+| Nivel 3 | 10,750 a 20,100 |
 
-**Empieza por el nivel 1.** La comida y el agua guardadas no están en los subtotales.
+**Empieza por el nivel 1.** La comida se suma aparte, por cada persona.

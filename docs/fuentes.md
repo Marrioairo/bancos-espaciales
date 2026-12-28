@@ -56,3 +56,7 @@ Vistas solo como extracto de búsqueda.
 - FRS en México: https://ondaterrestre.com/frecuenciaslibres/mexico/
 - T-Deck sin teléfono: https://meshtastic.org/docs/hardware/devices/lilygo/tdeck
 - Precios: https://listado.mercadolibre.com.mx/panel-solar-12v-100w y https://listado.mercadolibre.com.mx/bateria-lifepo4-12v-100-ah
+- RCP y sangrado: https://medlineplus.gov/spanish/ency/article/000013.htm y https://www.argentina.gob.ar/salud/primerosauxilios/rcp/adultos
+- Suero oral casero: https://www.tuasaude.com/es/news/2026/07/17/suero-casero-para-la-diarrea-leve-la-receta-de-la-oms-con-agua-sal-y-azucar/
+- Hervido y altitud: https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html
+- Letrinas y manos, normas Esfera: https://www.abidh.bvs.hn/docum/capacitacion/esfera/hdbk_c2.pdf

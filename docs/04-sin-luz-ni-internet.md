@@ -17,7 +17,7 @@
 
 ## Primer día
 
-1. **Llena todo lo que puedas con agua** antes de que se acabe la presión.
+1. **Llena todo lo que puedas con agua** antes de que se acabe la presión. Usa recipientes limpios y tapados.
 2. Desconecta los aparatos: el regreso de la luz puede traer picos.
 3. Apaga los teléfonos o ponlos en modo avión.
 4. No abras el refrigerador: aguanta 4 horas; un congelador lleno, 48 [B].
@@ -25,18 +25,88 @@
 6. Revisa medicinas que necesitan frío o que se están acabando.
 7. Acuerda punto de reunión y horario con tu gente.
 
+## Primeros auxilios sin teléfono
+
+No habrá ambulancia. **Toma un curso antes:** leer no sustituye practicar.
+
+Primero revisa que el lugar sea seguro. Si hay humo, gas o cables, no entres sin poder salir.
+
+### No respira
+
+1. Acuéstala boca arriba en el suelo y grita pidiendo ayuda.
+2. Manos en el centro del pecho. Comprime **5 a 6 cm, 100 a 120 veces por minuto** [B].
+3. Si sabes dar respiraciones: **30 compresiones y 2 respiraciones** [B]. Importan cuando fue ahogamiento, humo o monóxido [G].
+4. Si no sabes, comprime sin parar.
+5. Sigue hasta que respire, llegue ayuda o ya no puedas.
+
+Si está inconsciente **pero respira**, ponla de lado y vigílala.
+
+### Sangrado fuerte
+
+1. **Presiona directo** sobre la herida con tela limpia, fuerte y sin soltar, al menos 10 minutos [G].
+2. Si la tela se empapa, pon otra encima. No retires la primera.
+3. Solo si es en brazo o pierna y no para: torniquete ancho, 5 a 7 cm arriba de la herida, no sobre una articulación. Anota la hora y **no lo aflojes** [G].
+
+### Quemaduras, golpes y calor
+
+- **Quemadura:** agua limpia corriente o vertida, 20 minutos. Sin hielo, pasta dental ni mantequilla. No revientes ampollas. Cubre sin apretar [G].
+- **Fractura:** inmoviliza como está. No intentes enderezar [G].
+- **Golpe de calor** (piel muy caliente y confusión): sombra, moja todo el cuerpo y abanica. Es grave [G].
+- **Herida sucia:** lava bien con agua segura y jabón. Vigila calor, pus o línea roja.
+
+### Diarrea: el peligro del agua mala
+
+Suero casero [B]:
+
+- **1 litro** de agua segura
+- **6 cucharaditas** rasas de azúcar
+- **Media cucharadita** rasa de sal
+
+Dar sorbos seguidos. Si sabe más salado que las lágrimas, tíralo. Las sales comerciales son mejores.
+
+**Buscar médico como sea** [G]: casi no orina, ojos hundidos, mucho sueño o confusión, vomita todo, sangre en las heces, fiebre alta, más de 2 días, o es un bebé o persona mayor.
+
 ## Agua sin electricidad
 
 Calcula unos 4 litros por persona al día [B]. Si el agua está turbia, **primero fíltrala** con tela limpia y déjala asentar. Filtrar con tela no la desinfecta.
 
 | Método | Cómo | Límite |
 |---|---|---|
-| Hervir | 1 minuto con hervor fuerte [B] | Gasta leña |
+| Hervir | 1 minuto con hervor fuerte; 3 minutos arriba de 2,000 m de altitud [B] | Gasta leña |
 | Cloro al 6 % sin aroma ni aditivos | 2 gotas por litro, esperar 30 minutos [B]. Turbia o fría: el doble | No elimina todos los parásitos [G] |
 | Sol (SODIS) | Botella de PET transparente, hasta 2 L, al sol 6 horas; 2 días si está nublado [B] | No sirve con agua turbia |
 | Filtro personal | Beber a través de él | Muchos no retienen virus ni químicos [G] |
 
 **Ningún método de estos quita gasolina, pesticidas o metales.** Agua que huela a químico no se bebe.
+
+## Comida
+
+Por persona, para 2 semanas, unas 2,300 kcal al día [C]:
+
+| Alimento | Cantidad |
+|---|---|
+| Arroz | 3 kg |
+| Frijol o lenteja | 2 kg |
+| Avena o harina | 2 kg |
+| Aceite | medio litro |
+| Azúcar | 1 kg |
+| Sal | medio kilo |
+
+- Arroz y frijol piden agua y leña. Guarda también latas, galletas y crema de cacahuate para comer sin cocinar.
+- Abrelatas manual.
+- Guarda seco y cerrado. Usa y repón cada 6 meses.
+- Fórmula de bebé, dietas especiales y comida de mascotas van aparte.
+- Lata inflada, golpeada en la unión o que escupe al abrir: se tira.
+
+## Higiene y desechos
+
+Sin agua en la llave, el baño se vuelve una fuente de enfermedad.
+
+- **Baño de cubeta:** bolsa resistente, y después de cada uso cubrir con ceniza, tierra seca o aserrín. Tapar [G].
+- Al llenarse a la mitad, cerrar la bolsa y enterrarla.
+- Letrina o entierro: **al menos 30 m** de pozos, ríos y otras fuentes de agua [B].
+- **Lávate las manos** antes de comer y después del baño. Sin jabón, con ceniza [B].
+- Basura cerrada y lejos de donde duermen. Atrae ratas y moscas.
 
 ## Electricidad sin red
 

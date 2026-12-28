@@ -1,6 +1,6 @@
 # Energía a partir de basura: guía de consulta
 
-Versión 4, 27 de diciembre de 2026. Borra las anteriores.
+Versión 5, 28 de diciembre de 2026. Borra las anteriores.
 
 Para guardar y usar solo si algún día falta gas, luz o gasolina.
 
@@ -21,10 +21,10 @@ El monóxido de carbono (CO) **no huele ni se ve**.
 **Señales:** dolor de cabeza, mareo, náusea, debilidad, confusión, sueño, desmayo.
 
 1. Sal al aire libre de inmediato y saca a los demás si puedes hacerlo sin quedarte dentro.
-2. Llama al **911** y di que sospechas monóxido de carbono.
+2. Si hay teléfono, llama al **911**. Si no, pide ayuda con gritos o silbato y busca un médico.
 3. No vuelvas a entrar, ni a ventilar ni a apagar el equipo.
 4. Busca atención médica aunque te sientas mejor.
-5. Si la persona no respira, sigue las indicaciones del 911.
+5. Si no respira: compresiones en el centro del pecho, 100 a 120 por minuto, y respiraciones si sabes darlas.
 
 ### Qué tan rápido actúa
 
