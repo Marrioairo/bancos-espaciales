@@ -60,3 +60,16 @@ Vistas solo como extracto de búsqueda.
 - Suero oral casero: https://www.tuasaude.com/es/news/2026/07/17/suero-casero-para-la-diarrea-leve-la-receta-de-la-oms-con-agua-sal-y-azucar/
 - Hervido y altitud: https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html
 - Letrinas y manos, normas Esfera: https://www.abidh.bvs.hn/docum/capacitacion/esfera/hdbk_c2.pdf
+
+## Manual de supervivencia
+Leídos en el original:
+- FAO, conservación de carne, sacrificio y secado: https://www.fao.org/4/x6932e/X6932E00.htm
+- FAO, *Rural Tanning Techniques* (1974), remojo, depilado y curtido; copia en: https://preparedness-downloads.s3.amazonaws.com/Homestead-Skills/Other-Skills/Rural_Tanning_Techniques_No-68_1974.pdf
+- FAO, *Manual de biogás*: https://www.fao.org/4/as400s/as400s.pdf
+
+Vistos como extracto:
+- Curtido con sesos o yemas: https://www.outdoorlife.com/articles/hunting/2016/06/how-brain-tan-deer-hide-8-steps/
+- Destilador solar: https://en.wikipedia.org/wiki/Solar_still
+- Jabón de ceniza: https://www.ecoportal.net/econciencia/como-hacer-jabon-casero-con-cenizas-de-madera/
+- Enfermedades al manipular fauna: https://www.avma.org/resources/public-health/disease-precautions-hunters
+- Armado de biodigestor: https://cenida.una.edu.ni/relectronicos/REN10M828.pdf

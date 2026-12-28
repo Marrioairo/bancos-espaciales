@@ -13,13 +13,12 @@ Archivo de estudio sobre tres formas de obtener energía de residuos: gasura, co
 
 ## Documentos
 
-**Para imprimir:** [docs/Para-imprimir.pdf](docs/Para-imprimir.pdf) junta las guías en tamaño carta.
+**Empieza aquí:** [Manual de supervivencia (PDF para imprimir)](docs/Manual-supervivencia.pdf) · [en texto](docs/Manual-supervivencia.md)
+
 
 | Archivo | Para qué |
 |---|---|
 | [Guía para el celular (PDF)](docs/Guia-energia-de-basura.pdf) | Consulta sin internet |
-| [Sin luz ni internet (PDF)](docs/Guia-sin-luz-ni-internet.pdf) | Agua, energía y contacto cuando no hay ninguna red |
-| [Sin luz ni internet](docs/04-sin-luz-ni-internet.md) | La misma, en texto |
 | [Guía](docs/guia-preparacion.md) | La misma, en texto |
 | [Decisión de ruta](docs/00-fase0-decision.md) | Comparación, precios y cuentas |
 | [Manual del autor](docs/01-manual-auto-a-basura.md) | Resumen con páginas y contraste |
