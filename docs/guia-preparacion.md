@@ -122,7 +122,7 @@ Da un líquido inflamable sucio, no gasolina. El reactor casero puede tapar sus 
 
 ## Qué guardar desde hoy
 
-- Esta guía y los dos manuales, descargados en el celular: en una escasez puede no haber internet.
+- Esta guía impresa, y los dos manuales guardados en el equipo: no habrá internet.
 - Una alarma de monóxido de carbono y un extintor.
 - Lámparas y batería externa cargadas. Un panel solar pequeño, si se puede.
 - Agua, y comida que no necesite cocción.

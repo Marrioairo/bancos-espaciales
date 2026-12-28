@@ -13,10 +13,12 @@ Archivo de estudio sobre tres formas de obtener energía de residuos: gasura, co
 
 ## Documentos
 
+**Para imprimir:** [docs/Para-imprimir.pdf](docs/Para-imprimir.pdf) junta las guías en tamaño carta.
+
 | Archivo | Para qué |
 |---|---|
 | [Guía para el celular (PDF)](docs/Guia-energia-de-basura.pdf) | Consulta sin internet |
-| [Sin luz ni internet (PDF)](docs/Guia-sin-luz-ni-internet.pdf) | Satélite, red de malla, energía y computación de emergencia |
+| [Sin luz ni internet (PDF)](docs/Guia-sin-luz-ni-internet.pdf) | Agua, energía y contacto cuando no hay ninguna red |
 | [Sin luz ni internet](docs/04-sin-luz-ni-internet.md) | La misma, en texto |
 | [Guía](docs/guia-preparacion.md) | La misma, en texto |
 | [Decisión de ruta](docs/00-fase0-decision.md) | Comparación, precios y cuentas |
@@ -24,7 +26,7 @@ Archivo de estudio sobre tres formas de obtener energía de residuos: gasura, co
 | [Marco legal](docs/02-marco-legal-mexico.md) | Qué permiso pide cada ruta |
 | [Fases 1 a 4](docs/03-fases-1-a-4.md) | Protocolos archivados |
 | [Auditoría](docs/auditoria-plan.md) | Cumplimiento y errores corregidos |
-| [Lista de compras (PDF)](docs/Guia-lista-de-compras.pdf) | Equipo y precios por prioridad |
+| [Lista de compras (PDF)](docs/Guia-lista-de-compras.pdf) | Equipo para estar sin luz ni redes |
 | [Lista de compras](docs/05-lista-de-compras.md) | La misma, en texto |
 | [Fuentes](docs/fuentes.md) | Enlaces y fecha |
 | [Plan original](docs/plan-original.json) | Punto de partida |
