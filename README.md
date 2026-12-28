@@ -24,6 +24,8 @@ Archivo de estudio sobre tres formas de obtener energía de residuos: gasura, co
 | [Marco legal](docs/02-marco-legal-mexico.md) | Qué permiso pide cada ruta |
 | [Fases 1 a 4](docs/03-fases-1-a-4.md) | Protocolos archivados |
 | [Auditoría](docs/auditoria-plan.md) | Cumplimiento y errores corregidos |
+| [Lista de compras (PDF)](docs/Guia-lista-de-compras.pdf) | Equipo y precios por prioridad |
+| [Lista de compras](docs/05-lista-de-compras.md) | La misma, en texto |
 | [Fuentes](docs/fuentes.md) | Enlaces y fecha |
 | [Plan original](docs/plan-original.json) | Punto de partida |
 

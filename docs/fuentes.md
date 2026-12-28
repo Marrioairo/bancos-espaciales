@@ -74,3 +74,4 @@ Todas vistas solo como extracto de búsqueda.
 - Free-to-air, legal solo sin descifrar: https://en.wikipedia.org/wiki/FTA_receiver
 - Baliza PLB / Cospas-Sarsat, sin mensualidad: https://www.sarsat.noaa.gov/emergency-406-beacons/ y https://www.acrartex.com/news/how-beacon-rescues-work/
 - Prioridades y kit de 72 horas: https://www.ready.gov/kit y https://www.ready.gov/water
+- Precios de la lista de compras (dic 2026): RTL-SDR https://listado.mercadolibre.com.mx/rtl-sdr-v4 ; radios Baofeng https://baofengstore.mx/almacen-de-mexico/ ; LifeStraw https://www.amazon.com.mx/LifeStraw-Filtro-Agua-Personal-3-Piezas/dp/B07F48GZY9 ; lámparas https://www.mikels.com.mx/electrico/linternas-y-lamparas/lamparas-led-recargables ; Garmin inReach Mini 2 https://www.coppel.com/pdp/garmin-inreach-mini-2-flame-red-mkp-74636896
