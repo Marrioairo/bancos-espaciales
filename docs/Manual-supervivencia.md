@@ -54,8 +54,17 @@ Si puede toser, que tosa. Si no habla ni respira: **5 golpes entre los omóplato
 - **Herida:** lava bien con agua segura y jabón. Fiebre, pus o línea roja que avanza son infección grave.
 - **Golpe de calor** (piel muy caliente, confusión): sombra, mojar todo el cuerpo y abanicar [G].
 - **Frío** (temblor, torpeza): ropa seca, aislar del suelo, abrigar el tronco. No frotar ni acercar demasiado al fuego [G].
-- **Mordida:** lavar 15 minutos con agua y jabón [G].
-- **Víbora:** reposo, quitar anillos, llevar con un médico. No cortar, chupar ni amarrar [G].
+
+### Mordida de perro, gato, murciélago u otro animal [G]
+
+1. **Lavar 15 minutos** con agua corriente y jabón. Es lo que más protege de inmediato.
+2. No coser ni cerrar la herida.
+3. **Rabia:** cuando aparecen los síntomas casi siempre mata. La **vacuna** es urgente y sirve aunque pasen días: llega a donde la haya como sea.
+4. Si el animal es conocido, encerrarlo sin tocarlo y vigilarlo 10 días. Si enferma o muere, la urgencia es máxima.
+
+### Mordida de víbora [G]
+
+Reposo, quitar anillos y ropa apretada, llevar con un médico. No cortar, chupar, poner hielo ni amarrar.
 
 ### Diarrea
 
@@ -117,7 +126,7 @@ Deja reposar varias horas y pasa el agua clara por tela.
 | Método | Cómo | Cuando se acaba o falla |
 |---|---|---|
 | Hervir | 1 minuto de hervor fuerte; 3 arriba de 2,000 m [B] | Pide leña todos los días |
-| Cloro 6 % sin aroma | 2 gotas por litro, 30 minutos [B]; turbia o fría, el doble | Pierde fuerza con los meses [G] |
+| Cloro 6 % sin aroma | 2 gotas por litro, esperar 30 minutos [B]. Turbia o fría: el doble de gotas | Pierde fuerza con los meses [G] |
 | Sol | Botella PET transparente de hasta 2 L, 6 horas; 2 días si está nublado [B] | No sirve con agua turbia |
 | Filtro comprado | Según su instructivo | Se satura; muchos no retienen virus [G] |
 

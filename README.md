@@ -15,6 +15,10 @@ Archivo de estudio sobre tres formas de obtener energía de residuos: gasura, co
 
 **Empieza aquí:** [Manual de supervivencia (PDF para imprimir)](docs/Manual-supervivencia.pdf) · [en texto](docs/Manual-supervivencia.md)
 
+**Oficios y técnica:** [Tomo 2 (PDF)](docs/Manual-tomo2.pdf) · [en texto](docs/Manual-tomo2.md)
+
+**Biblioteca sin internet:** [instrucciones](biblioteca/LEEME.md): descarga de enciclopedias y libros, búsqueda en los manuales e IA local ([prueba](biblioteca/PRUEBA-IA.md)).
+
 
 | Archivo | Para qué |
 |---|---|
