@@ -10,7 +10,6 @@ Si se corta, vuelve a ejecutarlo: continúa donde iba y salta lo ya verificado.
 """
 import argparse
 import hashlib
-import json
 import os
 import re
 import shutil
@@ -90,6 +89,17 @@ DIRECTOS = [
     (2, "campo", "curtido-rural-fao-en.pdf",
      "https://preparedness-downloads.s3.amazonaws.com/Homestead-Skills/Other-Skills/"
      "Rural_Tanning_Techniques_No-68_1974.pdf", "Curtido de pieles, FAO 1974 (inglés, copia de terceros)", 17),
+]
+
+# Piezas para que la USB funcione sola: (nivel, carpeta, archivo, url, sha256, para qué, MB)
+PIEZAS = [
+    (1, "programas", "llamafile.exe", f"{HF}/mozilla-ai/llamafile_0.10/resolve/main/llamafile-0.10.7",
+     "fc6c53ebb362257d3a87df0c20e424381b16bf0d790e4e25aa64e32adfe3e9a5", "Motor de IA llamafile 0.10.7", 368),
+    (1, "programas", "python-3.14.11.nupkg", "https://api.nuget.org/v3-flatcontainer/python/3.14.11/python.3.14.11.nupkg",
+     "8a4fa1ea5416120d30b6488ac4757cd0ccca3f132e3b7da22d696ccad30090ae", "Python portátil para Windows", 16),
+    (1, "programas", "pypdf-7.4.2-py3-none-any.whl",
+     "https://files.pythonhosted.org/packages/22/9e/d1dfa9f3fe72390050fff365c34137aab93f9d46771046fdd33ba0281ada/pypdf-7.4.2-py3-none-any.whl",
+     "50c057d2928b337757944aff50d9da4f72666381f9f94f3684f490f1380bd3f7", "Lector de PDF pypdf", 1),
 ]
 
 # (nivel, archivo, repositorio, nombre en el repositorio, sha256, MB)
@@ -187,6 +197,11 @@ def tareas(nivel):
             def directo(raiz, carpeta=carpeta, archivo=archivo, url=url):
                 return [(os.path.join(raiz, carpeta, archivo), url, None)]
             salida.append((mb, para, directo))
+    for n, carpeta, archivo, url, sha, para, mb in PIEZAS:
+        if n <= nivel:
+            def pieza(raiz, carpeta=carpeta, archivo=archivo, url=url, sha=sha):
+                return [(os.path.join(raiz, carpeta, archivo), url, sha)]
+            salida.append((mb, para, pieza))
     for n, archivo, repo, nombre, sha, mb in MODELOS:
         if n <= nivel:
             def modelo(raiz, archivo=archivo, repo=repo, nombre=nombre, sha=sha):
@@ -209,11 +224,6 @@ def programas(raiz):
             clave = lambda n: [int(x) for x in re.findall(r"\d+", n)]
             ultimo = max(nombres, key=clave)
             salida.append((os.path.join(raiz, "programas", ultimo), indice + ultimo, None))
-    datos = json.load(abrir("https://api.github.com/repos/mozilla-ai/llamafile/releases/latest"))
-    for a in datos.get("assets", []):
-        if re.fullmatch(r"llamafile-[\d.]+", a["name"]):
-            sha = (a.get("digest") or "").removeprefix("sha256:") or None
-            salida.append((os.path.join(raiz, "programas", a["name"] + ".exe"), a["browser_download_url"], sha))
     return salida
 
 

@@ -1,79 +1,91 @@
-# Biblioteca sin internet
+# Biblioteca sin internet, en una USB
 
-Haz esto **ahora, con internet**, en tu computadora. El día que no haya red ya no se puede.
+## 1. Armar la USB (hazlo ahora, con internet)
 
-## 1. Descargar
+Necesitas en tu computadora [Python 3](https://www.python.org/downloads/) y una memoria en formato **exFAT** o NTFS. Con FAT32 no caben los archivos grandes.
 
-Necesitas [Python 3](https://www.python.org/downloads/) y espacio libre. Abre una terminal en esta carpeta.
+| Nivel | Descarga | USB recomendada |
+|---|---|---|
+| 1 | unos 8 GB | 32 GB |
+| 2 | unos 31 GB | 64 GB |
+| 3 | unos 61 GB | 128 GB |
+
+En una terminal, dentro de esta carpeta (cambia `E:\` por la letra de tu USB):
 
 ```
-python descargar.py --lista --nivel 3      ver todo y cuánto pesa
-python descargar.py --nivel 1              lo esencial, unos 7 GB
-python descargar.py --nivel 2              unos 30 GB
-python descargar.py --nivel 3              unos 60 GB
+python preparar_usb.py --destino E:\ --nivel 1
 ```
 
-Si se corta, repite el comando: continúa. Para bajar a un disco externo añade `--destino E:\biblioteca`.
+Si se corta, repite el mismo comando: continúa.
 
-| Nivel | Qué trae |
+## 2. Usarla (sin internet)
+
+- **Windows:** doble clic en `INICIAR.bat`. No necesita instalar nada.
+- **Linux o Mac:** `sh iniciar.sh`. Necesita `python3` instalado.
+
+Se abre una página donde preguntas. La IA tarda cerca de un minuto en cargar y pide unos 8 GB de memoria. Sobre 4 procesadores sin tarjeta gráfica, cada respuesta tardó entre 15 y 60 segundos.
+
+**Haz la prueba completa con el internet apagado antes de guardarla.**
+
+## 3. El cuaderno: tus fuentes
+
+Funciona como NotebookLM, pero en tu computadora:
+
+1. Copia tus PDF, MD o TXT a la carpeta `fuentes` de la USB (tus recetas, por ejemplo).
+2. En la página pulsa **vuelve a leer**.
+3. Pregunta.
+
+Qué hace para no inventar:
+
+| Control | Qué pasa |
 |---|---|
-| 1 | Medicina y preparación en español (MedlinePlus, Wikipedia médica, ready.gov), los cuatro libros de Hesperian, cirugía de la Cruz Roja, biogás, gasificador y el modelo de IA |
-| 2 | Wikipedia en español sin imágenes, reparación iFixit, libros de texto, diccionario, energía, cultivo, programación, un modelo de IA más chico |
-| 3 | Wikipedia con imágenes, electrónica, mecánica, robótica, redes, Linux y más |
+| Nada relacionado en tus fuentes | Dice que no está, sin preguntarle a la IA |
+| La IA no encuentra la respuesta en el texto | Dice que no está |
+| Las citas no aparecen palabra por palabra en el documento | Marca **no comprobada** y esconde la respuesta |
+| Una cifra o unidad no está en lo citado | Igual |
+| La IA se salta pasos numerados | Te los muestra aparte |
 
-## 2. Abrir los archivos
+**No es infalible.** Puede omitir algo que no sea un paso numerado, o citar bien una frase que no responde lo que preguntaste. Por eso abajo siempre ves el texto original, con archivo y página. Resultados de la prueba: [PRUEBA-IA.md](PRUEBA-IA.md).
 
-- **`.zim` (enciclopedias):** con [Kiwix](https://kiwix.org), en computadora o teléfono. El programa baja los instaladores a `programas/`.
-- **`.pdf`:** con cualquier lector. Copia al teléfono los de salud.
+No lee fotos ni escaneos sin texto: te avisa cuál.
 
-## 3. Preguntar a tus manuales
+## 4. Qué hay de cada tema que pediste
 
-Funciona sin IA; muestra las secciones relacionadas de los dos manuales:
+| Tema | Dónde | Nivel |
+|---|---|---|
+| Supervivencia, bosque y montaña, señales, protocolos, caza, pesca | Manuales 1 y 2 | 1 |
+| Medicina, enfermería, odontología, partos | Libros de Hesperian, MedlinePlus, Wikipedia médica | 1 |
+| Cirugía | Cirugía de guerra, Cruz Roja, en inglés | 1 |
+| Recetas | Recetario y conservación de comida | 1 |
+| Energía con basura, biogás | Manual de Auto a Basura y FAO | 1 |
+| Energías renovables, hidroponía, cultivo | Tomo 2, Appropedia, Energypedia, foros de cultivo | 2 |
+| Mecánica y reparación | Tomo 2, iFixit en español | 2 |
+| Programación y software | Manuales de Python, C, Bash y Git | 2 |
+| Química, ingeniería, arquitectura, física | Wikipedia y libros de texto | 2 |
+| Electrónica, electricidad, redes, robótica, hardware, sistemas | Foros técnicos en inglés y Tomo 2 | 3 |
+| Meditación, botánica, medicina tradicional, alcohol, materiales | Fichas cortas del Tomo 2 y Wikipedia | 1 y 2 |
 
-```
-python preguntar.py "me mordió un perro"
-```
+**Lo más flojo:** no encontré para descargar un libro completo de botánica medicinal ni de medicina tradicional. Si consigues uno en PDF, ponlo en `fuentes`.
 
-## 4. IA local (opcional)
+## 5. Abrir las enciclopedias y libros
 
-Usa [llamafile](https://github.com/mozilla-ai/llamafile/releases) (el programa lo baja a `programas/`). En Windows el archivo debe terminar en `.exe`; en Linux y Mac dale permiso con `chmod +x`.
+- **`.zim`:** con [Kiwix](https://kiwix.org) (el programa lo baja a `programas`). El cuaderno **no** lee estos archivos.
+- **`.pdf`:** con cualquier lector. Para preguntarles con el cuaderno, cópialos a `fuentes`.
 
-```
-llamafile --server -m ia/Qwen3.5-4B-Q4_K_M.gguf --port 8080 --jinja
-```
+## 6. Para revivir computadoras
 
-En otra ventana:
-
-```
-python preguntar.py --ia "me mordió un perro"
-```
-
-Pide unos 8 GB de memoria en la computadora. **La IA se equivoca**: ve [PRUEBA-IA.md](PRUEBA-IA.md). Manda el texto del manual, que sale primero.
-
-## 5. Computadoras recicladas
-
-Para revivir un equipo, descarga y graba hoy en una USB una distribución ligera: [Debian](https://www.debian.org/distrib/), [MX Linux](https://mxlinux.org) o [antiX](https://antixlinux.com). Pruébala arrancando antes de guardarla.
-
-## 6. Más fuentes para bajar a mano
-
-El programa no las incluye y **no las probé desde aquí**:
-
-- [Surgical care at the district hospital](https://iris.who.int/handle/10665/42564), OMS.
-- [OpenStax en español](https://openstax.org/subjects): física, química y matemáticas.
-- [Biblioteca de Medicina Tradicional Mexicana](http://www.medicinatradicionalmexicana.unam.mx), UNAM.
-- Mapas sin conexión de tu región.
+Graba en otra USB una distribución ligera y pruébala: [Debian](https://www.debian.org/distrib/), [MX Linux](https://mxlinux.org) o [antiX](https://antixlinux.com).
 
 ## Qué se probó y qué no
 
-Probado desde la sesión de trabajo, el 29 de diciembre de 2026:
+**Probado**, en Linux:
+- Las 32 enciclopedias existen, con su código de verificación.
+- Libros, manuales, modelo, motor llamafile, Python portátil y lector de PDF bajan y su código coincide.
+- La USB armada arrancó con `iniciar.sh` y respondió preguntas con PDF y texto.
+- Pruebas automáticas: `python -m unittest`.
 
-- Las 32 enciclopedias existen en Kiwix, con su código de verificación.
-- Los 111 archivos de libros y manuales bajaron completos con este programa.
-- Los dos modelos bajaron y su código coincide.
-- La descarga con reanudación y la búsqueda tienen pruebas automáticas: `python -m unittest`.
-
-**Sin probar:** la bajada de los archivos `.zim` (salen de servidores espejo que aquí estaban bloqueados), la de los programas lectores y llamafile, y todo en Windows. La IA se probó con el servidor de llama.cpp, que es el motor de llamafile.
+**Sin probar:** `INICIAR.bat` y todo en Windows y Mac, la bajada de las enciclopedias `.zim` (sus servidores estaban bloqueados) y la de Kiwix.
 
 ## Derechos
 
-Cada obra es de sus autores y se baja de su sitio para uso propio. Hesperian permite compartir sin lucro citando la fuente. No subas estos archivos a internet como si fueran tuyos.
+Cada obra es de sus autores y se baja de su sitio para uso propio. Hesperian permite compartir sin lucro citando la fuente.

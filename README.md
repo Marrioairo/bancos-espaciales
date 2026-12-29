@@ -17,7 +17,7 @@ Archivo de estudio sobre tres formas de obtener energía de residuos: gasura, co
 
 **Oficios y técnica:** [Tomo 2 (PDF)](docs/Manual-tomo2.pdf) · [en texto](docs/Manual-tomo2.md)
 
-**Biblioteca sin internet:** [instrucciones](biblioteca/LEEME.md): descarga de enciclopedias y libros, búsqueda en los manuales e IA local ([prueba](biblioteca/PRUEBA-IA.md)).
+**Biblioteca sin internet en una USB:** [instrucciones](biblioteca/LEEME.md): enciclopedias, libros y un cuaderno que responde con tus fuentes ([prueba](biblioteca/PRUEBA-IA.md)). [Recetario](docs/Recetario.pdf).
 
 
 | Archivo | Para qué |

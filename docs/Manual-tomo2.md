@@ -300,6 +300,6 @@ Destilar para beber puede requerir permiso, y venderlo lo requiere. Este manual 
 
 ## 21. La IA sin internet
 
-Un modelo pequeño corre en una laptop común. **Sirve** para resumir, traducir, ordenar notas y ayudar con código.
+Un modelo pequeño corre en una laptop común. En la USB, el **cuaderno** contesta solo con lo que hay en tus fuentes, por ejemplo recetas, y comprueba sus citas.
 
-**No sirve para decidir sobre salud o peligro.** En nuestra prueba dio respuestas equivocadas y con seguridad. Usa `preguntar.py`: muestra primero el texto del manual y luego, si quieres, el resumen. **Manda el texto.**
+**No sirve para decidir sobre salud o peligro.** Sin fuentes dio respuestas equivocadas y con seguridad. Puede omitir cosas. **Manda el texto del documento.**
